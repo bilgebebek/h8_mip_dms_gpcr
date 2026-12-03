@@ -13,7 +13,9 @@ MIP = ⟨µH⟩ × P(α-H)
 - P(α-H): predicted α-helical propensity (NetSurfP).
 - ΔMIP = MIP(mutant) − MIP(wild type).
 
-Source: Fig. S4B of Schmidt et al. (2025). How per-residue NetSurfP output is reduced to one P(α-H) value is not stated there. This is an open assumption, tested by reproducing the paper's values for β2 and AT1.
+Source: Fig. S4B of Schmidt et al. (2025).
+
+Assumption: NetSurfP gives the P(α-H) value directly. This have not been checked yet.
 
 ## Approach
 1. Build a coverage table of receptors, assays, scan types, H8 positions and H8 variants.
