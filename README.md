@@ -15,7 +15,7 @@ MIP = ⟨µH⟩ × P(α-H)
 
 Source: Fig. S4B of Schmidt et al. (2025).
 
-Assumption: NetSurfP gives the P(α-H) value directly. This have not been checked yet.
+Assumption: NetSurfP gives the P(α-H) value directly. This has not been checked yet.
 
 ## Approach
 1. Build a coverage table of receptors, assays, scan types, H8 positions and H8 variants.
