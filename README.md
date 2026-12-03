@@ -26,8 +26,9 @@ Source: Fig. S4B of Schmidt et al. (2025). How per-residue NetSurfP output is re
 µOR, β2AR, CCR5, CXCR4, AT1R. Negative control: MC4R (melanocortin receptors show no membrane binding in the paper). GPR161 is optional. Final selection depends on coverage in the database.
 
 ## Expected outcomes
-- Correlation with expression or trafficking assays: supports the MIP principle with independent data.
-- No correlation: the assay does not measure trafficking, or the effect is small. The paper predicts this for signaling assays.
+- ΔMIP correlates with DMS scores in expression-based assays, but little or not at all in signaling assays or the MC4R control, as the paper predicts.
+- A machine learning model using ΔMIP predicts DMS effects better than simple baselines such as hydrophobicity or net charge, and holds up under leave-one-receptor-out validation. If it doesn't, ΔMIP adds little beyond simple properties.
+- In short MD simulations of 2–3 systems, mutants with lower MIP show weaker H8 association with the bilayer than wild type, and the reverse for higher MIP. These simulations are illustrative only.
 
 ## Data
 - Database: GPCR-DMS Database v1.1.0 (Howard, M. K.), per-variant data from 21 published GPCR studies in 24 datasets across 14 human receptors, aligned to GPCRdb numbering. Zenodo: [10.5281/zenodo.24387304](https://doi.org/10.5281/zenodo.24387304). Code: [GitHub](https://github.com/matthewkarlhoward/GPCR-DMS-Database).
