@@ -37,11 +37,19 @@ Source: Fig. S4B of Schmidt et al. (2025). How per-residue NetSurfP output is re
 - Each dataset used is cited from the database's `REFERENCES.md`.
 
 ## Repository structure
-data/ # not committed
-scripts/ # download and processing
-src/ # mip.py and analysis code
-results/ # tables and figures
-README.md
+
+```text
+.
+├── data/          # Raw data, not committed; filled by scripts/download_data.py
+├── scripts/       # Data download and processing scripts
+├── src/           # mip.py and analysis code (planned)
+├── results/       # Tables and figures (planned)
+└── README.md
+```
+
+- `data/` is created when you run `python scripts/download_data.py` (~214 MB download).
+- `src/` will hold the MIP calculation (`mip.py`) and the analysis code.
+- `results/` will hold the output tables and figures.
 
 
 ## Limitations
