@@ -22,7 +22,7 @@ Assumption: NetSurfP gives the P(α-H) value directly. This has not been checked
 2. Compute ΔMIP for each H8 mutation.
 3. Compare ΔMIP with standardised DMS scores, separating expression-based assays from signaling assays.
 4. Test simple ML models with leave-one-receptor-out validation.
-5. Run short molecular dynamics (MD) on 2–3 systems.
+5. Run short molecular dynamics (MD) on 1–2 systems.
 
 ## Receptors
 µOR, β2AR, CCR5, CXCR4, AT1R. Negative control: MC4R (melanocortin receptors show no membrane binding in the paper). GPR161 is optional. Final selection depends on coverage in the database.
