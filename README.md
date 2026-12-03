@@ -56,7 +56,6 @@ Source: Fig. S4B of Schmidt et al. (2025). How per-residue NetSurfP output is re
 - ΔMIP is a sequence-based estimate and does not model the membrane directly.
 - DMS assays differ between studies, so scores are standardised within each study.
 - The DMS data may cover few H8 positions per receptor.
-- Not every chosen receptor may be in the database.
 
 ## References
 - Schmidt JH, Herlo R, Rombach J, et al., Madsen KL. Membrane curvature association of amphipathic helix 8 drives constitutive endocytosis of GPCRs. *Science Advances* 11(33), 2025. DOI: [10.1126/sciadv.adv1499](https://doi.org/10.1126/sciadv.adv1499)
