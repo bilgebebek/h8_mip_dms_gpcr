@@ -26,8 +26,8 @@ Source: Fig. S4B of Schmidt et al. (2025). How per-residue NetSurfP output is re
 µOR, β2AR, CCR5, CXCR4, AT1R. Negative control: MC4R (melanocortin receptors show no membrane binding in the paper). GPR161 is optional. Final selection depends on coverage in the database.
 
 ## Expected outcomes
-- **Hypothesis 1 (statistics):** ΔMIP correlates with DMS scores in expression-based assays. This is not tested in Schmidt et al. (2025). That paper reports no correlation between MIP and agonist-induced internalization, β-arrestin recruitment or G protein coupling, so we expect weaker or no correlation in signaling assays and in the MC4R control.
-- **Hypothesis 2 (machine learning):** A model using ΔMIP predicts DMS effects better than simple baselines such as hydrophobicity or net charge, and holds up under leave-one-receptor-out validation. If it doesn't, ΔMIP adds little beyond simple properties.
+- ΔMIP correlates with DMS scores in expression-based assays. This is not tested in Schmidt et al. (2025). That paper reports no correlation between MIP and agonist-induced internalization, β-arrestin recruitment or G protein coupling, so we expect weaker or no correlation in signaling assays and in the MC4R control.
+- A model using ΔMIP predicts DMS effects better than simple baselines such as hydrophobicity or net charge, and holds up under leave-one-receptor-out validation. If it doesn't, ΔMIP adds little beyond simple properties.
 - In short MD simulations of 2–3 systems, mutants with lower MIP show weaker H8 association with the bilayer than wild type, and the reverse for higher MIP. These simulations are illustrative only.
 
 ## Data
