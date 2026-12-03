@@ -1,4 +1,4 @@
-# Testing the H8 membrane insertion propensity principle with GPCR deep mutational scans
+# Testing the H8 membrane insertion propensity (MIP) principle with GPCR deep mutational scans
 
 ## Question
 Do helix 8 (H8) mutations that change membrane insertion propensity (ΔMIP) also change receptor surface expression or trafficking in deep mutational scanning (DMS) data?
